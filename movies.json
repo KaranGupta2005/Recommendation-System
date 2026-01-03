@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "tags": "space future nasa science wormhole time emotional survival"
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "tags": "dream subconscious mind heist psychology thriller time"
+  },
+  {
+    "id": 3,
+    "title": "The Martian",
+    "tags": "space mars survival science nasa isolation engineering"
+  },
+  {
+    "id": 4,
+    "title": "Gravity",
+    "tags": "space astronaut survival disaster tension isolation"
+  },
+  {
+    "id": 5,
+    "title": "Arrival",
+    "tags": "aliens language time science emotional philosophy"
+  },
+  {
+    "id": 6,
+    "title": "Blade Runner 2049",
+    "tags": "future dystopia ai humanity cyberpunk identity"
+  },
+  {
+    "id": 7,
+    "title": "Ex Machina",
+    "tags": "ai consciousness psychology manipulation thriller technology"
+  },
+  {
+    "id": 8,
+    "title": "Her",
+    "tags": "ai love loneliness future emotional relationship"
+  },
+  {
+    "id": 9,
+    "title": "The Matrix",
+    "tags": "simulation reality ai philosophy action dystopia"
+  },
+  {
+    "id": 10,
+    "title": "Dune",
+    "tags": "desert future politics power prophecy space"
+  },
+  {
+    "id": 11,
+    "title": "Avatar",
+    "tags": "alien planet nature war future science"
+  },
+  {
+    "id": 12,
+    "title": "Star Wars",
+    "tags": "space war force adventure rebellion"
+  },
+  {
+    "id": 13,
+    "title": "Ready Player One",
+    "tags": "virtual reality gaming future adventure nostalgia"
+  },
+  {
+    "id": 14,
+    "title": "Wall-E",
+    "tags": "robot future loneliness environment love"
+  },
+  {
+    "id": 15,
+    "title": "Mad Max Fury Road",
+    "tags": "post-apocalyptic action survival desert chaos"
+  },
+  {
+    "id": 16,
+    "title": "Titanic",
+    "tags": "romance love ship tragedy historical emotional"
+  },
+  {
+    "id": 17,
+    "title": "The Notebook",
+    "tags": "romance love emotional drama relationship"
+  },
+  {
+    "id": 18,
+    "title": "La La Land",
+    "tags": "music love dreams emotional romance"
+  },
+  {
+    "id": 19,
+    "title": "Before Sunrise",
+    "tags": "romance conversation relationship travel emotional"
+  },
+  {
+    "id": 20,
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "tags": "memory love psychology emotional science"
+  },
+  {
+    "id": 21,
+    "title": "Joker",
+    "tags": "psychology mental illness crime dark society"
+  },
+  {
+    "id": 22,
+    "title": "The Dark Knight",
+    "tags": "crime justice hero chaos thriller"
+  },
+  {
+    "id": 23,
+    "title": "Fight Club",
+    "tags": "psychology identity chaos rebellion dark"
+  },
+  {
+    "id": 24,
+    "title": "Se7en",
+    "tags": "serial killer crime mystery dark thriller"
+  },
+  {
+    "id": 25,
+    "title": "Gone Girl",
+    "tags": "mystery psychology manipulation thriller relationship"
+  },
+  {
+    "id": 26,
+    "title": "Shutter Island",
+    "tags": "psychology illusion mental asylum thriller mystery"
+  },
+  {
+    "id": 27,
+    "title": "Prisoners",
+    "tags": "crime mystery kidnapping dark thriller"
+  },
+  {
+    "id": 28,
+    "title": "The Prestige",
+    "tags": "magic obsession rivalry science mystery"
+  },
+  {
+    "id": 29,
+    "title": "Parasite",
+    "tags": "society class thriller dark drama"
+  },
+  {
+    "id": 30,
+    "title": "Whiplash",
+    "tags": "music obsession pressure ambition psychology"
+  },
+  {
+    "id": 31,
+    "title": "Up",
+    "tags": "adventure emotional friendship journey"
+  },
+  {
+    "id": 32,
+    "title": "Forrest Gump",
+    "tags": "life journey emotional history friendship"
+  },
+  {
+    "id": 33,
+    "title": "The Shawshank Redemption",
+    "tags": "prison hope friendship freedom drama"
+  },
+  {
+    "id": 34,
+    "title": "Into the Wild",
+    "tags": "journey nature freedom survival philosophy"
+  },
+  {
+    "id": 35,
+    "title": "Life of Pi",
+    "tags": "survival ocean faith journey philosophy"
+  },
+  {
+    "id": 36,
+    "title": "Gladiator",
+    "tags": "revenge honor war historical drama"
+  },
+  {
+    "id": 37,
+    "title": "Braveheart",
+    "tags": "freedom war history rebellion"
+  },
+  {
+    "id": 38,
+    "title": "John Wick",
+    "tags": "assassin revenge action crime"
+  },
+  {
+    "id": 39,
+    "title": "The Social Network",
+    "tags": "technology startup ambition betrayal drama"
+  },
+  {
+    "id": 40,
+    "title": "The Imitation Game",
+    "tags": "mathematics war code intelligence history"
+  },
+  {
+    "id": 41,
+    "title": "A Beautiful Mind",
+    "tags": "mathematics psychology genius mental illness"
+  },
+  {
+    "id": 42,
+    "title": "Black Swan",
+    "tags": "psychology obsession art dark"
+  },
+  {
+    "id": 43,
+    "title": "No Country for Old Men",
+    "tags": "crime fate violence thriller dark"
+  },
+  {
+    "id": 44,
+    "title": "The Grand Budapest Hotel",
+    "tags": "adventure comedy friendship nostalgia"
+  },
+  {
+    "id": 45,
+    "title": "Inglourious Basterds",
+    "tags": "war revenge history violence"
+  },
+  {
+    "id": 46,
+    "title": "The Revenant",
+    "tags": "survival wilderness revenge nature"
+  },
+  {
+    "id": 47,
+    "title": "Moon",
+    "tags": "space isolation clone psychology sci-fi"
+  },
+  {
+    "id": 48,
+    "title": "Oblivion",
+    "tags": "future earth memory sci-fi action"
+  },
+  {
+    "id": 49,
+    "title": "Edge of Tomorrow",
+    "tags": "time loop war sci-fi action"
+  },
+  {
+    "id": 50,
+    "title": "Minority Report",
+    "tags": "future crime prediction sci-fi thriller"
+  }
+]
